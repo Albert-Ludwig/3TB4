@@ -1,0 +1,274 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Hongliang Qi/Desktop/MECHTRON 3TB4/LAB1/LAB1_prelab/simulation/qsim
+vCounter
+Z1 !s110 1769363860
+!i10b 1
+!s100 ^R7o=V^]1_`93_iI7Gz1c0
+Io7g:oWYmOY5X7Gl0Qk<gZ3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1769363860
+Z3 8Prelab1.vo
+Z4 FPrelab1.vo
+Z5 L0 31
+Z6 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z7 !s108 1769363860.000000
+Z8 !s107 Prelab1.vo|
+Z9 !s90 -work|work|Prelab1.vo|
+!i113 1
+Z10 o-work work
+Z11 tCvgOpt 0
+n@counter
+vCounter_vlg_vec_tst
+R1
+!i10b 1
+!s100 ^baP_>@Z]PS3Ina6eW6e^1
+IPRY]Q[4lL]LGAa`_=D<RG3
+R2
+R0
+w1769363859
+8Waveform5.vwf.vt
+FWaveform5.vwf.vt
+Z12 L0 29
+R6
+r1
+!s85 0
+31
+R7
+!s107 Waveform5.vwf.vt|
+!s90 -work|work|Waveform5.vwf.vt|
+!i113 1
+R10
+R11
+n@counter_vlg_vec_tst
+vD_flip_flop
+Z13 !s110 1769359177
+!i10b 1
+!s100 ahY[O_IPMDMWHY[keMiHC1
+I9nhg[He@G_BOO1m?SmL_N1
+R2
+R0
+w1769359175
+R3
+R4
+R5
+R6
+r1
+!s85 0
+31
+Z14 !s108 1769359177.000000
+R8
+R9
+!i113 1
+R10
+R11
+n@d_flip_flop
+vD_flip_flop_reset
+!s110 1769360116
+!i10b 1
+!s100 S4U1ZC3oTSOiXdeT:I_Ok2
+IjMc=hC6ALaDoBH=3XDJHD3
+R2
+R0
+w1769360116
+R3
+R4
+R5
+R6
+r1
+!s85 0
+31
+Z15 !s108 1769360116.000000
+R8
+R9
+!i113 1
+R10
+R11
+n@d_flip_flop_reset
+vD_flip_flop_reset_enable
+Z16 !s110 1769360932
+!i10b 1
+!s100 ia:Gg9g@>;fc_BUQB@I>T2
+IBQ`mk=2AmQL>j89<Y_;C:0
+R2
+R0
+w1769360932
+R3
+R4
+R5
+R6
+r1
+!s85 0
+31
+Z17 !s108 1769360932.000000
+R8
+R9
+!i113 1
+R10
+R11
+n@d_flip_flop_reset_enable
+vD_flip_flop_reset_enable_vlg_vec_tst
+R16
+!i10b 1
+!s100 1TbQZ7CGgfI3H6F8lEgka0
+IaD]8m6O=YIC>>;9XeOo@K3
+R2
+R0
+w1769360931
+8Waveform2.vwf.vt
+FWaveform2.vwf.vt
+R12
+R6
+r1
+!s85 0
+31
+R17
+!s107 Waveform2.vwf.vt|
+!s90 -work|work|Waveform2.vwf.vt|
+!i113 1
+R10
+R11
+n@d_flip_flop_reset_enable_vlg_vec_tst
+vD_flip_flop_reset_vlg_vec_tst
+!s110 1769360117
+!i10b 1
+!s100 >Jz313jzO`d=FUM`8?ThG0
+I8ScIB0N`kUBKz2RTW>iR_2
+R2
+R0
+w1769360115
+8Waveform1.vwf.vt
+FWaveform1.vwf.vt
+R12
+R6
+r1
+!s85 0
+31
+R15
+!s107 Waveform1.vwf.vt|
+!s90 -work|work|Waveform1.vwf.vt|
+!i113 1
+R10
+R11
+n@d_flip_flop_reset_vlg_vec_tst
+vD_flip_flop_vlg_vec_tst
+R13
+!i10b 1
+!s100 Vb8e_]aibU;>ZjQG_o>5a1
+IL[ClkbT^PJ1dVjL0BiBGh3
+R2
+R0
+w1769359174
+8Waveform.vwf.vt
+FWaveform.vwf.vt
+R12
+R6
+r1
+!s85 0
+31
+R14
+!s107 Waveform.vwf.vt|
+!s90 -work|work|Waveform.vwf.vt|
+!i113 1
+R10
+R11
+n@d_flip_flop_vlg_vec_tst
+vD_latch
+Z18 !s110 1769362150
+!i10b 1
+!s100 bAQb`zO7<ggFlSJOdj22W3
+InJX;h^X7bfbj<=g6E8Xi^3
+R2
+R0
+w1769362150
+R3
+R4
+R5
+R6
+r1
+!s85 0
+31
+Z19 !s108 1769362150.000000
+R8
+R9
+!i113 1
+R10
+R11
+n@d_latch
+vD_latch_vlg_vec_tst
+R18
+!i10b 1
+!s100 47]Q299G8C^66BdkD4gQQ0
+IWSd<ond^n@X>HAMQe@Az00
+R2
+R0
+w1769362149
+8Waveform3.vwf.vt
+FWaveform3.vwf.vt
+R12
+R6
+r1
+!s85 0
+31
+R19
+!s107 Waveform3.vwf.vt|
+!s90 -work|work|Waveform3.vwf.vt|
+!i113 1
+R10
+R11
+n@d_latch_vlg_vec_tst
+vMultiplexer
+Z20 !s110 1769362617
+!i10b 1
+!s100 OoQ0ID;Q_G_6;D_>]FV^i2
+ILNT_KHC1Fgz0NU`V60jOZ1
+R2
+R0
+Z21 w1769362616
+R3
+R4
+R5
+R6
+r1
+!s85 0
+31
+Z22 !s108 1769362617.000000
+R8
+R9
+!i113 1
+R10
+R11
+n@multiplexer
+vMultiplexer_vlg_vec_tst
+R20
+!i10b 1
+!s100 85O=oOB<<o53;Ggc1fekF1
+I;D:lGU4:mUN9iS<Ffk]kG2
+R2
+R0
+R21
+8Waveform4.vwf.vt
+FWaveform4.vwf.vt
+R12
+R6
+r1
+!s85 0
+31
+R22
+!s107 Waveform4.vwf.vt|
+!s90 -work|work|Waveform4.vwf.vt|
+!i113 1
+R10
+R11
+n@multiplexer_vlg_vec_tst

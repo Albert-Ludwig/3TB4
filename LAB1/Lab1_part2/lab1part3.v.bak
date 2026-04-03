@@ -1,0 +1,51 @@
+module lab1part3(
+    input CLOCK_50,        // 板载 50MHz 时钟
+    input [9:0] SW,        // 开关
+    input [3:0] KEY,       // 按键 (KEY0 复位, KEY3 计数)
+    output [6:0] HEX0      // 数码管
+);
+
+    wire [3:0] decoder_input; // 最终送给译码器的信号
+    reg [3:0] mux_out;        // 多路选择器的输出
+    
+    // 计数器输出信号
+    wire [3:0] cnt_key_out;   // 按键计数结果
+    wire [29:0] cnt_clk_out;  // 时钟计数结果
+    
+    // 复位信号 (KEY0 按下是0，正好用于 active low reset)
+    wire reset_sys = KEY[0];
+
+    // 1. 实例化按键计数器 (用 KEY3 当时钟)
+    counter #(.WIDTH(4)) key_ctr (
+        .clk(KEY[3]),       // 按键作为时钟源
+        .reset_n(reset_sys), 
+        .enable(1'b1), 
+        .result(cnt_key_out)
+    );
+
+    // 2. 实例化时钟计数器 (用 CLOCK_50 当时钟)
+    // 这是一个 30 位的计数器，我们只取最高 4 位，这样人眼才能看清变化
+    counter #(.WIDTH(30)) clk_ctr (
+        .clk(CLOCK_50),
+        .reset_n(reset_sys),
+        .enable(1'b1),
+        .result(cnt_clk_out)
+    );
+
+    // 3. 多路选择器 (根据 SW9 和 SW8 选择)
+    always @(*) begin
+        case ({SW[9], SW[8]}) // 拼接成 2 位信号
+            2'b00: mux_out = SW[3:0];              // 模式 0: 手动
+            2'b01: mux_out = cnt_key_out;          // 模式 1: 按键计数
+            2'b10: mux_out = cnt_clk_out[29:26];   // 模式 2: 自动计数 (取高位)
+            2'b11: mux_out = 4'b1111;              // 模式 3: 黑屏 (Input 15)
+        endcase
+    end
+
+    // 4. 连接到七段译码器
+    seven_seg_decoder u_decoder (
+        .x(mux_out),
+        .hex_LEDs(HEX0)
+    );
+
+endmodule

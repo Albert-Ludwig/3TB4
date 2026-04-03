@@ -1,0 +1,94 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Hongliang Qi/Desktop/MECHTRON 3TB4/LAB2/LAB2_TUT/simulation/qsim
+vclock_divider
+Z1 !s110 1769904506
+!i10b 1
+!s100 Defj<^N2@3oDb_cKkX>2V1
+IPkTnR1>:D85jcJ2IcT^nN3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1769904506
+Z3 8prelab2.vo
+Z4 Fprelab2.vo
+Z5 L0 31
+Z6 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z7 !s108 1769904506.000000
+Z8 !s107 prelab2.vo|
+Z9 !s90 -work|work|prelab2.vo|
+!i113 1
+Z10 o-work work
+Z11 tCvgOpt 0
+vclock_divider_vlg_vec_tst
+R1
+!i10b 1
+!s100 IoV9SKzUZHFL8eQdAhLfH3
+IdcFik2Y6V9iLEf2J2GWAm1
+R2
+R0
+w1769904505
+8Waveform1.vwf.vt
+FWaveform1.vwf.vt
+Z12 L0 29
+R6
+r1
+!s85 0
+31
+R7
+!s107 Waveform1.vwf.vt|
+!s90 -work|work|Waveform1.vwf.vt|
+!i113 1
+R10
+R11
+vcounter
+Z13 !s110 1769908576
+!i10b 1
+!s100 YlZM?8c^A8fKYbD;2UNff1
+I[m4;G2i9nTh>M2lG_[oLh2
+R2
+R0
+w1769908576
+R3
+R4
+R5
+R6
+r1
+!s85 0
+31
+Z14 !s108 1769908576.000000
+R8
+R9
+!i113 1
+R10
+R11
+vcounter_vlg_vec_tst
+R13
+!i10b 1
+!s100 mcdN0cKnX28SNMCcD`8h`0
+I9?Tab5HhjS8<1Q^[Zh`gz0
+R2
+R0
+w1769908575
+8Waveform2.vwf.vt
+FWaveform2.vwf.vt
+R12
+R6
+r1
+!s85 0
+31
+R14
+!s107 Waveform2.vwf.vt|
+!s90 -work|work|Waveform2.vwf.vt|
+!i113 1
+R10
+R11

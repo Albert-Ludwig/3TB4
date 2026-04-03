@@ -1,0 +1,101 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'CLOCK_50'
+Slack : -3.007
+TNS   : -129.043
+
+Type  : Slow 1100mV 85C Model Setup 'clock_divider:CLK_DIV|clk_ms'
+Slack : -1.920
+TNS   : -47.532
+
+Type  : Slow 1100mV 85C Model Hold 'clock_divider:CLK_DIV|clk_ms'
+Slack : 0.260
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'CLOCK_50'
+Slack : 0.397
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'CLOCK_50'
+Slack : -0.394
+TNS   : -24.625
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clock_divider:CLK_DIV|clk_ms'
+Slack : -0.394
+TNS   : -15.819
+
+Type  : Slow 1100mV 0C Model Setup 'CLOCK_50'
+Slack : -3.017
+TNS   : -129.877
+
+Type  : Slow 1100mV 0C Model Setup 'clock_divider:CLK_DIV|clk_ms'
+Slack : -2.023
+TNS   : -49.605
+
+Type  : Slow 1100mV 0C Model Hold 'clock_divider:CLK_DIV|clk_ms'
+Slack : 0.235
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'CLOCK_50'
+Slack : 0.397
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : -0.429
+TNS   : -26.644
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clock_divider:CLK_DIV|clk_ms'
+Slack : -0.394
+TNS   : -15.813
+
+Type  : Fast 1100mV 85C Model Setup 'CLOCK_50'
+Slack : -1.772
+TNS   : -58.395
+
+Type  : Fast 1100mV 85C Model Setup 'clock_divider:CLK_DIV|clk_ms'
+Slack : -0.717
+TNS   : -17.061
+
+Type  : Fast 1100mV 85C Model Hold 'clock_divider:CLK_DIV|clk_ms'
+Slack : 0.089
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'CLOCK_50'
+Slack : 0.218
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'CLOCK_50'
+Slack : -0.461
+TNS   : -4.546
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clock_divider:CLK_DIV|clk_ms'
+Slack : 0.141
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'CLOCK_50'
+Slack : -1.592
+TNS   : -49.206
+
+Type  : Fast 1100mV 0C Model Setup 'clock_divider:CLK_DIV|clk_ms'
+Slack : -0.678
+TNS   : -15.774
+
+Type  : Fast 1100mV 0C Model Hold 'clock_divider:CLK_DIV|clk_ms'
+Slack : 0.073
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'CLOCK_50'
+Slack : 0.205
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : -0.480
+TNS   : -4.525
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clock_divider:CLK_DIV|clk_ms'
+Slack : 0.145
+TNS   : 0.000
+
+------------------------------------------------------------

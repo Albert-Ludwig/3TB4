@@ -1,0 +1,101 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'CLOCK_50'
+Slack : -1.452
+TNS   : -34.065
+
+Type  : Slow 1100mV 85C Model Setup 'KEY[3]'
+Slack : -0.197
+TNS   : -0.761
+
+Type  : Slow 1100mV 85C Model Hold 'KEY[3]'
+Slack : 0.373
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'CLOCK_50'
+Slack : 0.379
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'CLOCK_50'
+Slack : -0.394
+TNS   : -15.631
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'KEY[3]'
+Slack : -0.394
+TNS   : -2.597
+
+Type  : Slow 1100mV 0C Model Setup 'CLOCK_50'
+Slack : -1.576
+TNS   : -37.000
+
+Type  : Slow 1100mV 0C Model Setup 'KEY[3]'
+Slack : -0.235
+TNS   : -0.943
+
+Type  : Slow 1100mV 0C Model Hold 'KEY[3]'
+Slack : 0.348
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'CLOCK_50'
+Slack : 0.379
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : -0.394
+TNS   : -16.755
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'KEY[3]'
+Slack : -0.394
+TNS   : -2.724
+
+Type  : Fast 1100mV 85C Model Setup 'CLOCK_50'
+Slack : -0.356
+TNS   : -5.585
+
+Type  : Fast 1100mV 85C Model Setup 'KEY[3]'
+Slack : 0.281
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'KEY[3]'
+Slack : 0.188
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'CLOCK_50'
+Slack : 0.200
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'CLOCK_50'
+Slack : -0.091
+TNS   : -2.606
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'KEY[3]'
+Slack : -0.089
+TNS   : -0.439
+
+Type  : Fast 1100mV 0C Model Setup 'CLOCK_50'
+Slack : -0.337
+TNS   : -5.071
+
+Type  : Fast 1100mV 0C Model Setup 'KEY[3]'
+Slack : 0.309
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'KEY[3]'
+Slack : 0.180
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'CLOCK_50'
+Slack : 0.189
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : -0.088
+TNS   : -2.570
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'KEY[3]'
+Slack : -0.088
+TNS   : -0.433
+
+------------------------------------------------------------

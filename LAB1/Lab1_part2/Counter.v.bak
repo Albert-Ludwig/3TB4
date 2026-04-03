@@ -1,0 +1,15 @@
+module counter(
+    input clk, 
+    input reset_n, 
+    input enable, 
+    output reg [WIDTH-1:0] result  // 注意这里用了 WIDTH 参数
+);
+    parameter WIDTH = 4; // 默认宽度是 4，但可以改
+
+    always @(posedge clk or negedge reset_n) begin
+        if (!reset_n)
+            result <= {WIDTH{1'b0}}; // 自动把 WIDTH 个 0 填进去
+        else if (enable)
+            result <= result + 1'b1;
+    end
+endmodule

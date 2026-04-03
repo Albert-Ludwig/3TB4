@@ -1,0 +1,11 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/Hongliang Qi/Desktop/MECHTRON 3TB4/LAB1/TUT1/tut1_prelab/light.v
+source_file = 1, C:/Users/Hongliang Qi/Desktop/MECHTRON 3TB4/LAB1/TUT1/tut1_prelab/Waveform.vwf
+source_file = 1, C:/Users/Hongliang Qi/Desktop/MECHTRON 3TB4/LAB1/TUT1/tut1_prelab/db/light.cbx.xml
+design_name = light
+instance = comp, \f~output , f~output, light, 1
+instance = comp, \x3~input , x3~input, light, 1
+instance = comp, \x1~input , x1~input, light, 1
+instance = comp, \x2~input , x2~input, light, 1
+instance = comp, \f~0 , f~0, light, 1
+instance = comp, \~QUARTUS_CREATED_GND~I , ~QUARTUS_CREATED_GND~I, light, 1
