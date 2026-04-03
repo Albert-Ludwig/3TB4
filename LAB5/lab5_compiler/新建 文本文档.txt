@@ -1,0 +1,4 @@
+CLR r0          ; 
+SR0 #2          ; 
+MOV r1 r0       ; 
+BR #-1          ; 

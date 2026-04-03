@@ -1,0 +1,5 @@
+SR0 #15 ; Peng's number
+SRH0 #2 ;
+MOV R1 R0 ;
+ADDI R0 #3 ;
+ADDI R0 #2 ;

@@ -1,0 +1,11 @@
+module Three_to_one_Multiplexer(input [15:0] raw_signal, input [15:0] filter_signal, input [15:0] echo_signal, 
+											input [1:0] select, output [15:0] out_signal};
+	always @(*) begin
+		case(select)
+			2'b00: out = raw_signal;
+			2'b01: out = filter_signal;
+			2'b10: out = echo_signal;
+			default: out = raw_signal;
+		end
+	end
+endmodule

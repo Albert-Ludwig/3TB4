@@ -1,0 +1,237 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "selected0[0]",
+					"strict" : false
+				},
+				{
+					"name" : "selected0[1]",
+					"strict" : false
+				},
+				{
+					"name" : "selected0[2]",
+					"strict" : false
+				},
+				{
+					"name" : "selected0[3]",
+					"strict" : false
+				},
+				{
+					"name" : "selected0[4]",
+					"strict" : false
+				},
+				{
+					"name" : "selected0[5]",
+					"strict" : false
+				},
+				{
+					"name" : "selected0[6]",
+					"strict" : false
+				},
+				{
+					"name" : "selected0[7]",
+					"strict" : false
+				},
+				{
+					"name" : "selected1[0]",
+					"strict" : false
+				},
+				{
+					"name" : "selected1[1]",
+					"strict" : false
+				},
+				{
+					"name" : "selected1[2]",
+					"strict" : false
+				},
+				{
+					"name" : "selected1[3]",
+					"strict" : false
+				},
+				{
+					"name" : "selected1[4]",
+					"strict" : false
+				},
+				{
+					"name" : "selected1[5]",
+					"strict" : false
+				},
+				{
+					"name" : "selected1[6]",
+					"strict" : false
+				},
+				{
+					"name" : "selected1[7]",
+					"strict" : false
+				},
+				{
+					"name" : "delay[0]",
+					"strict" : false
+				},
+				{
+					"name" : "delay[1]",
+					"strict" : false
+				},
+				{
+					"name" : "delay[2]",
+					"strict" : false
+				},
+				{
+					"name" : "delay[3]",
+					"strict" : false
+				},
+				{
+					"name" : "delay[4]",
+					"strict" : false
+				},
+				{
+					"name" : "delay[5]",
+					"strict" : false
+				},
+				{
+					"name" : "delay[6]",
+					"strict" : false
+				},
+				{
+					"name" : "delay[7]",
+					"strict" : false
+				},
+				{
+					"name" : "position[0]",
+					"strict" : false
+				},
+				{
+					"name" : "position[1]",
+					"strict" : false
+				},
+				{
+					"name" : "position[2]",
+					"strict" : false
+				},
+				{
+					"name" : "position[3]",
+					"strict" : false
+				},
+				{
+					"name" : "position[4]",
+					"strict" : false
+				},
+				{
+					"name" : "position[5]",
+					"strict" : false
+				},
+				{
+					"name" : "position[6]",
+					"strict" : false
+				},
+				{
+					"name" : "position[7]",
+					"strict" : false
+				},
+				{
+					"name" : "register0[0]",
+					"strict" : false
+				},
+				{
+					"name" : "register0[1]",
+					"strict" : false
+				},
+				{
+					"name" : "register0[2]",
+					"strict" : false
+				},
+				{
+					"name" : "register0[3]",
+					"strict" : false
+				},
+				{
+					"name" : "register0[4]",
+					"strict" : false
+				},
+				{
+					"name" : "register0[5]",
+					"strict" : false
+				},
+				{
+					"name" : "register0[6]",
+					"strict" : false
+				},
+				{
+					"name" : "register0[7]",
+					"strict" : false
+				},
+				{
+					"name" : "select0[0]",
+					"strict" : false
+				},
+				{
+					"name" : "select0[1]",
+					"strict" : false
+				},
+				{
+					"name" : "select1[0]",
+					"strict" : false
+				},
+				{
+					"name" : "select1[1]",
+					"strict" : false
+				},
+				{
+					"name" : "data[0]",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "reset_n",
+					"strict" : false
+				},
+				{
+					"name" : "wr_select[1]",
+					"strict" : false
+				},
+				{
+					"name" : "write",
+					"strict" : false
+				},
+				{
+					"name" : "wr_select[0]",
+					"strict" : false
+				},
+				{
+					"name" : "data[1]",
+					"strict" : false
+				},
+				{
+					"name" : "data[2]",
+					"strict" : false
+				},
+				{
+					"name" : "data[3]",
+					"strict" : false
+				},
+				{
+					"name" : "data[4]",
+					"strict" : false
+				},
+				{
+					"name" : "data[5]",
+					"strict" : false
+				},
+				{
+					"name" : "data[6]",
+					"strict" : false
+				},
+				{
+					"name" : "data[7]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
